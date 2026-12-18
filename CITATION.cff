@@ -1,21 +1,29 @@
 cff-version: 1.2.0
-message: "Please cite the manuscript and the exact repository commit used."
-title: "GSE341665 manuscript reproduction code"
+message: "If you use this analysis code, please cite the associated manuscript and software release."
+title: "Analysis code for: Epithelial Smad4 deficiency is associated with enamel defects and reduced expression of genes involved in ameloblast differentiation"
 type: software
+version: "2.0.0"
+date-released: "2026-12-18"
 license: MIT
 repository-code: "https://github.com/LabOnoM/GSE341665"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.21637766"
+    description: "Zenodo archival record for study data objects and versioned analysis code"
 authors:
-  - {family-names: Wang, given-names: Ziyi}
-  - {family-names: Zheng, given-names: Xinyu}
-  - {family-names: Ono, given-names: Mitsuaki}
-  - {family-names: Su, given-names: Dian}
-  - {family-names: Hu, given-names: Fei}
-  - {family-names: Liu, given-names: Xianghui}
-  - {family-names: He, given-names: Zhiwei}
-  - {family-names: Xie, given-names: Xiaohua}
-references:
-  - type: data
-    title: "Data for Epithelial Smad4 loss reprograms ameloblast identity and metabolism"
-    doi: "10.5281/zenodo.21637766"
-version: "2026.10.04-roast-only"
-date-released: "2026-10-04"
+  - family-names: Wang
+    given-names: Ziyi
+  - family-names: Zheng
+    given-names: Xinyu
+  - family-names: Ono
+    given-names: Mitsuaki
+  - family-names: Su
+    given-names: Dian
+  - family-names: Hu
+    given-names: Fei
+  - family-names: Liu
+    given-names: Xianghui
+  - family-names: He
+    given-names: Zhiwei
+  - family-names: Xie
+    given-names: Xiaohua

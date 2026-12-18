@@ -1,0 +1,7 @@
+sample_id,genotype,parental_line,n_libraries
+T69A_RosaSmad4KO,WT,T69A,1
+T69A_S1Smad4KO,KO,T69A,2
+T69A_S2Smad4KO,KO,T69A,2
+T6LOH_RosaSmad4KO,WT,T6LOH,3
+T6LOH_S1Smad4KO,KO,T6LOH,3
+T6LOH_S2Smad4KO,KO,T6LOH,3

@@ -1,0 +1,40 @@
+{
+  "title": "Analysis code for: Epithelial Smad4 deficiency is associated with enamel defects and reduced expression of genes involved in ameloblast differentiation",
+  "upload_type": "software",
+  "description": "Version 2.0.0 reproducible analysis scripts for downstream bulk RNA-seq gene-program tests (ROAST), single-cell deconvolution (GSE146855), PanelApp amelogenesis imperfecta gene enrichment, genome-wide genotype-only sensitivity models omitting W1, public-dataset cross-checks, targeted RT-qPCR/immunoblot statistical verification, and native-aspect-ratio figure assembly.",
+  "creators": [
+    {"name": "Wang, Ziyi", "affiliation": "Okayama University"},
+    {"name": "Zheng, Xinyu", "affiliation": "The University of Osaka; Harbin Medical University"},
+    {"name": "Ono, Mitsuaki", "affiliation": "Okayama University"},
+    {"name": "Su, Dian", "affiliation": "Harbin Medical University"},
+    {"name": "Hu, Fei", "affiliation": "Harbin Medical University"},
+    {"name": "Liu, Xianghui", "affiliation": "Harbin Medical University"},
+    {"name": "He, Zhiwei", "affiliation": "Shenzhen Hospital, Southern Medical University"},
+    {"name": "Xie, Xiaohua", "affiliation": "Harbin Medical University"}
+  ],
+  "license": "MIT",
+  "version": "2.0.0",
+  "keywords": [
+    "Smad4",
+    "amelogenesis",
+    "dental epithelium",
+    "enamel",
+    "RNA-seq",
+    "amelogenesis imperfecta",
+    "Mus musculus"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE341665",
+      "relation": "isSupplementTo",
+      "scheme": "url",
+      "resource_type": "dataset"
+    },
+    {
+      "identifier": "https://github.com/LabOnoM/GSE341665/tree/v2.0.0",
+      "relation": "isDerivedFrom",
+      "scheme": "url",
+      "resource_type": "software"
+    }
+  ]
+}
